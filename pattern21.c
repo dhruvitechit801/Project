@@ -1,0 +1,22 @@
+#include <stdio.h>
+int main()
+{
+
+
+	int n,i,j,l,k=1;
+
+	printf("Enter Number of Rows : ");
+	scanf("%d",&n);
+
+	for(i=n;i>=1;i--)
+	{
+		for(l=1,k=i;l<=n-i+1;l++)
+		{
+			printf("%3d",k);
+			k++;
+		}
+		printf("\n");
+	}
+
+	return 0;
+}
